@@ -1,0 +1,32 @@
+# Configuration de PARIS
+
+
+# l'utilisateur par defaut et le mot de passe par defaut
+login.default.name =  infocentre_dbo
+login.default.pwd =  infocentre_dbo
+
+# Nom de l'application
+application.name = PARIS
+
+# Version
+application.version = 1.00.00
+
+# version test
+application.test.version = f
+
+# l'image de l'écran LoginWindow
+application.icon = /images/agf.gif
+
+# les différentes URL des serveurs et leurs noms 
+server.url.production    = Production, jdbc:sybase:Tds:ap_infocpt:24100, INFOCENTRE
+server.url.recette       = Recette, jdbc:sybase:Tds:ar_infocpt:24100, INFOCENTRE
+server.url.developpement = Développement, jdbc:sybase:Tds:ad_infocpt:34100, INFOCENTRE
+server.url.integration   = Intégration, jdbc:sybase:Tds:ai_infocpt:34100, INFOCENTRE_INT
+
+# Pilote de la base
+server.driver = com.sybase.jdbc2.jdbc.SybDriver
+
+# Serveur par defaut dans le cambobox (Si NONE, par ordre alpha)
+server.default.url = NONE
+
+
