@@ -9,5 +9,5 @@ Ce fichier contient le paramétrage de l'application :
 
 un exemple de fichier commenté est attaché à cette page.
 
-[[codjo-standalone-common - ApplicationData^Application.txt]]
+[[Application.txt]]
 
