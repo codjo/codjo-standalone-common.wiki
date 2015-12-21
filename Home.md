@@ -11,13 +11,13 @@ Librairie
 
 ## Mise en place
 
-* [[Intégration|Intégration de codjo-standalone-common]] dans un projet
-* [[Utilisation|Utilisation de codjo-standalone-common]] de la librairie
+* Intégration dans un projet
+* Utilisation de la librairie
 
 ## Utilisation avancée
 
-* [[codjo-standalone-common - Profile properties]]
-* [[codjo-standalone-common - ApplicationData]]
+* [[Profile properties]]
+* [[ApplicationData]]
 
 ## Notes
 
