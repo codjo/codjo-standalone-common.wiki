@@ -9,5 +9,5 @@ Ce fichier contient le paramétrage de l'application :
 
 un exemple de fichier commenté est attaché à cette page.
 
-[[attachments/Application.txt]]
+<a href="attachments/Application.txt">Application.txt</a>
 
