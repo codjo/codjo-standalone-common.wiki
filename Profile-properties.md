@@ -4,13 +4,11 @@ Un fichier se trouvant dans le CLASS_PATH, nommé "profile.properties" contient 
 La localisation du fichier "profile.properties" peut etre changée en positionnant la properties system "com.agf.profile.file"  
 System.setProperty("com.agf.profile.file", "/preferences/profileAlis.properties")
 Cette property doit être positionnée avant le premier appel a getUserFor(). 
-* Exemple de fichier : 
+* Exemple de fichier : <br/>
 _SEE_ADMIN_MENU = Maintenance
 DELETE_QUOTATION = Maintenance, Reporting_
-* Exemple d'utilisation : 
+* Exemple d'utilisation :  <br/>
 (au démarrage de l'application> user = User.getUserFor(con);
-{noformat}
+
  if (user.isAllowedTo("SEE_ADMIN_MENU"))
  buildAdminMenu(); 
-
-{noformat}
